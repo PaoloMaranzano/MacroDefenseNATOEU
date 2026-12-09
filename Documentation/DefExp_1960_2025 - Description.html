@@ -5315,34 +5315,23 @@ report of 2026 (section 5.1), the 2025 edition of STAN, AMECO Autumn
 </div>
 <div id="id_10-reproducibility" class="section level2">
 <h2>10. Reproducibility</h2>
-<p>The datasets are built by R scripts (R 4.5.1) in the folder
-<code>Dataset retrieving and building</code>:</p>
-<ul>
-<li><code>Data retrieving - &lt;source&gt;.R</code>: one script per
-source. It downloads the data through the API of the source (or the
-Excel files of the NATO report and of the EDA Defence Data) and saves
-them, as csv and RData, in <code>Retrieved data/&lt;source&gt;</code>.
-Every download is recorded, with date and address, in
-<code>Retrieved data/Download_log.csv</code>;</li>
-<li><code>Data building - &lt;source&gt;.R</code>: one script per
-source. It reads the retrieved data and converts them (section 4);
-<code>Data building - Final merge.R</code> merges them,
-<code>Data building - EDA.R</code> and
-<code>Data building - Military employment and GFCF.R</code> prepare the
-EDA data and the employment and GFCF of the defence industry,
-<code>Data building - OECD TiVA.R</code> and
-<code>Data building - Eurostat national accounts by industry.R</code>
-build the alternative series (section 8), and
-<code>Data building - DefExp datasets.R</code> builds the three
-datasets, the aggregates, the <code>_ext</code> variables and the
-metadata; <code>Data building - Description.R</code> writes this
-description from the metadata and the template
-<code>Documentation/Description template.md</code>;</li>
-<li><code>Dataset retrieving and building - Run all.R</code> runs the
-whole procedure (downloads and building);</li>
-<li>all the outputs are written in the subfolder
-<code>Output</code>.</li>
-</ul>
+<p>The datasets are built with R (version 4.5.1) in three steps:</p>
+<ol style="list-style-type: decimal">
+<li><strong>Download.</strong> The data of each source are downloaded
+through its API, or as Excel files for the NATO report and the EDA
+Defence Data, which have no API. The page and the download address of
+every original series are listed in section 5 and in the sheet
+<code>Links</code> of the metadata; every download is recorded with its
+date and address.</li>
+<li><strong>Treatment.</strong> The data of each source are converted as
+described in section 4 and in the part of section 5 on that source, and
+the sources are merged. The employment and investment of the defence
+industry (section 5.5) and the alternative series (section 8) are built
+in separate steps.</li>
+<li><strong>Datasets and documentation.</strong> The three datasets, the
+aggregates, the <code>_ext</code> variables, the metadata workbook and
+this description are written from the merged data.</li>
+</ol>
 <p>R packages: <code>tidyverse</code>, <code>readxl</code>,
 <code>openxlsx</code>, <code>haven</code>, <code>eurostat</code>,
 <code>ARDECO</code>, <code>imputeTS</code>, <code>httr</code>,
@@ -5352,10 +5341,7 @@ whole procedure (downloads and building);</li>
 NATO historical tables 1949–2013, the ICIO/WIOD trade extraction, the EU
 KLEMS military value added of Germany and Spain, and the shares of the
 Aerospace and Defence Industrial Ecosystem.</p>
-<p>The scripts that built the 1960–2023 release
-(<code>BuildingData - &lt;source&gt;.R</code>) are unchanged; the new
-versions mark every change with the comment
-<code>[MODIFICA dic. 2026]</code>.</p>
+<p>The R scripts are available from the authors on request.</p>
 </div>
 </div>
 

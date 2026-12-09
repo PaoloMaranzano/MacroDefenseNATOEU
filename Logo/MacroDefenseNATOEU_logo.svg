@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="500" height="600" viewBox="40 30 160 192" role="img" aria-labelledby="title">
+  <title id="title">MacroDefenseNATOEU: a shield holding economy, society and environment</title>
+  <path d="M120 40 L190 62 L190 120 C190 165 158 195 120 212 C82 195 50 165 50 120 L50 62 Z" fill="#1F3A5F"/>
+  <polyline points="120,88 94,136 146,136 120,88" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-opacity="0.55"/>
+  <circle cx="120" cy="88" r="24" fill="#8FB8DE"/>
+  <rect x="108" y="90" width="6" height="10" fill="#1F3A5F"/>
+  <rect x="117" y="84" width="6" height="16" fill="#1F3A5F"/>
+  <rect x="126" y="77" width="6" height="23" fill="#1F3A5F"/>
+  <circle cx="94" cy="136" r="24" fill="#F2A541"/>
+  <circle cx="94" cy="127" r="5.5" fill="#FFFFFF"/>
+  <rect x="86" y="134" width="16" height="14" rx="6" fill="#FFFFFF"/>
+  <circle cx="146" cy="136" r="24" fill="#3A8D5B"/>
+  <path d="M136 146 C136 130 148 124 158 124 C158 138 150 146 136 146 Z" fill="#FFFFFF"/>
+  <line x1="138" y1="144" x2="153" y2="129" stroke="#3A8D5B" stroke-width="1.5" stroke-linecap="round"/>
+</svg>

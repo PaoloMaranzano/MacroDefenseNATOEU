@@ -1,4 +1,4 @@
-# MacroDefenseNATOEU
+# MacroDefenseNATOEU <img src="Logo/MacroDefenseNATOEU_logo.svg" align="right" height="132" alt="MacroDefenseNATOEU logo" />
 ### A comprehensive dataset on military, social and macroeconomic dynamics in Europe, 1960–2025
 
 This repository hosts the research project on the joint dynamics of military expenditure,
@@ -28,6 +28,7 @@ MacroDefenseNATOEU/
 │   ├── DefExp_1960_2025 - Description .pdf .html      sources, methods and coverage
 │   ├── DefExp_1960_2025 - Metadata.xlsx               variables, units, sources, links, coverage
 │   └── DefExp_1960_2025 - Extrapolation_log.csv       series extrapolated in the _ext variables
+├── Logo/                                              logo of the project (.svg, .png)
 ├── Previous_releases/
 │   └── DefExp_1960_2023/                              release 1960–2023 (xlsx, RData, metadata)
 ├── StamegnaEtAl2024_PEPSPP/                           replication package, Stamegna et al. (2024)
